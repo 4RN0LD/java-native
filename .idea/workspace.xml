@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d12cf4b3-e224-4c56-9fa6-03fc9fb21a21" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenRunner">
+    <option name="environmentProperties">
+      <map>
+        <entry key="ACSvcPort" value="17532" />
+        <entry key="ALLUSERSPROFILE" value="C:\ProgramData" />
+        <entry key="APPDATA" value="C:\Users\arnol\AppData\Roaming" />
+        <entry key="COMPUTERNAME" value="ROG-DE-ARNOLD" />
+        <entry key="ComSpec" value="C:\WINDOWS\system32\cmd.exe" />
+        <entry key="CommandPromptType" value="Native" />
+        <entry key="CommonProgramFiles" value="C:\Program Files\Common Files" />
+        <entry key="CommonProgramFiles(x86)" value="C:\Program Files (x86)\Common Files" />
+        <entry key="CommonProgramW6432" value="C:\Program Files\Common Files" />
+        <entry key="DevEnvDir" value="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\" />
+        <entry key="DriverData" value="C:\Windows\System32\Drivers\DriverData" />
+        <entry key="EFC_20204_1592913036" value="1" />
+        <entry key="EXTERNAL_INCLUDE" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" />
+        <entry key="ExtensionSdkDir" value="C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs" />
+        <entry key="Framework40Version" value="v4.0" />
+        <entry key="FrameworkDir" value="C:\Windows\Microsoft.NET\Framework64\" />
+        <entry key="FrameworkDir64" value="C:\Windows\Microsoft.NET\Framework64\" />
+        <entry key="FrameworkVersion" value="v4.0.30319" />
+        <entry key="FrameworkVersion64" value="v4.0.30319" />
+        <entry key="GOPATH" value="C:\Users\arnol\go" />
+        <entry key="HOMEDRIVE" value="$PROJECT_DIR$/../../../../.." />
+        <entry key="HOMEPATH" value="\Users\arnol" />
+        <entry key="INCLUDE" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\ATLMFC\include;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt" />
+        <entry key="LIB" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64" />
+        <entry key="LIBPATH" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\ATLMFC\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319" />
+        <entry key="LOCALAPPDATA" value="C:\Users\arnol\AppData\Local" />
+        <entry key="LOGONSERVER" value="\\ROG-DE-ARNOLD" />
+        <entry key="NUMBER_OF_PROCESSORS" value="16" />
+        <entry key="OS" value="Windows_NT" />
+        <entry key="OneDrive" value="C:\Users\arnol\OneDrive" />
+        <entry key="OneDriveConsumer" value="C:\Users\arnol\OneDrive" />
+        <entry key="PATHEXT" value=".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC" />
+        <entry key="PROCESSOR_ARCHITECTURE" value="AMD64" />
+        <entry key="PROCESSOR_IDENTIFIER" value="AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD" />
+        <entry key="PROCESSOR_LEVEL" value="25" />
+        <entry key="PROCESSOR_REVISION" value="7401" />
+        <entry key="PROMPT" value="$P$G" />
+        <entry key="PSModulePath" value="C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules" />
+        <entry key="PUBLIC" value="C:\Users\Public" />
+        <entry key="Path" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\VCPackages;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\bin\Roslyn;C:\Program Files\Microsoft Visual Studio\2022\Community\Team Tools\DiagnosticsHub\Collector;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\Program Files\Microsoft Visual Studio\2022\Community\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\doctl\;C:\Program Files\doctl\;C:\Program Files\doctl\;C:\Program Files\Go\bin;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Git\cmd;C:\Users\arnol\.jbang\bin;C:\Users\arnol\AppData\Local\Programs\Python\Launcher\;C:\Users\arnol\AppData\Local\Microsoft\WindowsApps;C:\Users\arnol\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\arnol\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\arnol\AppData\Local\Microsoft\WindowsApps;C:\Users\arnol\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin;C:\Users\arnol\go\bin;;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\Program Files\Microsoft Visual Studio\2022\Community\VC\vcpkg" />
+        <entry key="Platform" value="x64" />
+        <entry key="ProgramData" value="C:\ProgramData" />
+        <entry key="ProgramFiles" value="C:\Program Files" />
+        <entry key="ProgramFiles(x86)" value="C:\Program Files (x86)" />
+        <entry key="ProgramW6432" value="C:\Program Files" />
+        <entry key="RlsSvcPort" value="22112" />
+        <entry key="SESSIONNAME" value="Console" />
+        <entry key="SystemDrive" value="$PROJECT_DIR$/../../../../.." />
+        <entry key="SystemRoot" value="C:\WINDOWS" />
+        <entry key="TEMP" value="C:\Users\arnol\AppData\Local\Temp" />
+        <entry key="TMP" value="C:\Users\arnol\AppData\Local\Temp" />
+        <entry key="UCRTVersion" value="10.0.26100.0" />
+        <entry key="USERDOMAIN" value="ROG-DE-ARNOLD" />
+        <entry key="USERDOMAIN_ROAMINGPROFILE" value="ROG-DE-ARNOLD" />
+        <entry key="USERNAME" value="arnol" />
+        <entry key="USERPROFILE" value="C:\Users\arnol" />
+        <entry key="UniversalCRTSdkDir" value="C:\Program Files (x86)\Windows Kits\10\" />
+        <entry key="VCIDEInstallDir" value="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\VC\" />
+        <entry key="VCINSTALLDIR" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\" />
+        <entry key="VCPKG_ROOT" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\vcpkg" />
+        <entry key="VCToolsInstallDir" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\" />
+        <entry key="VCToolsRedistDir" value="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.44.35112\" />
+        <entry key="VCToolsVersion" value="14.44.35207" />
+        <entry key="VS170COMNTOOLS" value="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\Tools\" />
+        <entry key="VSCMD_ARG_HOST_ARCH" value="x64" />
+        <entry key="VSCMD_ARG_TGT_ARCH" value="x64" />
+        <entry key="VSCMD_ARG_app_plat" value="Desktop" />
+        <entry key="VSCMD_VER" value="17.14.6" />
+        <entry key="VSINSTALLDIR" value="C:\Program Files\Microsoft Visual Studio\2022\Community\" />
+        <entry key="VisualStudioVersion" value="17.0" />
+        <entry key="WindowsLibPath" value="C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0" />
+        <entry key="WindowsSDKLibVersion" value="10.0.26100.0\" />
+        <entry key="WindowsSDKVersion" value="10.0.26100.0\" />
+        <entry key="WindowsSdkBinPath" value="C:\Program Files (x86)\Windows Kits\10\bin\" />
+        <entry key="WindowsSdkDir" value="C:\Program Files (x86)\Windows Kits\10\" />
+        <entry key="WindowsSdkVerBinPath" value="C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\" />
+        <entry key="__DOTNET_ADD_64BIT" value="1" />
+        <entry key="__DOTNET_PREFERRED_BITNESS" value="64" />
+        <entry key="__VSCMD_PREINIT_PATH" value="C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\doctl\;C:\Program Files\doctl\;C:\Program Files\doctl\;C:\Program Files\Go\bin;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Git\cmd;C:\Users\arnol\.jbang\bin;C:\Users\arnol\AppData\Local\Programs\Python\Launcher\;C:\Users\arnol\AppData\Local\Microsoft\WindowsApps;C:\Users\arnol\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\arnol\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\arnol\AppData\Local\Microsoft\WindowsApps;C:\Users\arnol\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-7.1.1-full_build\bin;C:\Users\arnol\go\bin;" />
+        <entry key="windir" value="C:\WINDOWS" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="31DN2PfATeevLgqFaAH2EY8bpo6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "JAR Application.jni-first-project-1.0-SNAPSHOT.jar.executor": "Run",
+    "JAR Application.jni-first-project-1.0.0-SNAPSHOT.jar.executor": "Run",
+    "Maven.jni-first-project [clean].executor": "Run",
+    "Maven.jni-first-project [compile,-Pnative-msvc].executor": "Run",
+    "Maven.jni-first-project [compile...].executor": "Run",
+    "Maven.jni-first-project [install].executor": "Run",
+    "Maven.jni-first-project [package].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.runner",
+    "show.migrate.to.gradle.popup": "false"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\arnol\java-projects\jni\jni-first-project\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn compile -Pgenerate-headers" />
+      <command value="mvn compile -Pnative-msvc" />
+      <command value="mvn package" />
+      <command value="mvn clean" />
+      <command value="mvn install" />
+    </option>
+  </component>
+  <component name="RunManager" selected="JAR Application.jni-first-project-1.0.0-SNAPSHOT.jar">
+    <configuration name="App" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.arnoldnorabuena.App" />
+      <module name="jni-first-project" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.arnoldnorabuena.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="jni-first-project-1.0-SNAPSHOT.jar" type="JarApplication" temporary="true">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/target/jni-first-project-1.0-SNAPSHOT.jar" />
+      <method v="2" />
+    </configuration>
+    <configuration name="jni-first-project-1.0.0-SNAPSHOT.jar" type="JarApplication" temporary="true">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/target/jni-first-project-1.0.0-SNAPSHOT.jar" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JAR Application.jni-first-project-1.0.0-SNAPSHOT.jar" />
+        <item itemvalue="JAR Application.jni-first-project-1.0-SNAPSHOT.jar" />
+        <item itemvalue="Application.App" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d12cf4b3-e224-4c56-9fa6-03fc9fb21a21" name="Changes" comment="" />
+      <created>1755054477071</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755054477071</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
