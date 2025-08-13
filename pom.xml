@@ -4,7 +4,7 @@
 
     <groupId>com.arnoldnorabuena</groupId>
     <artifactId>jni-first-project</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0.0-SNAPSHOT</version>
     <packaging>jar</packaging>
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
@@ -22,16 +22,85 @@
         </dependency>
     </dependencies>
     <build>
-<!--        <resources>-->
-<!--            <resource>-->
-<!--                <directory>${project.basedir}</directory>-->
-<!--                <includes>-->
-<!--                    <include>app.dll</include>-->
-<!--                </includes>-->
-<!--                <targetPath>natives</targetPath>-->
-<!--            </resource>-->
-<!--        </resources>-->
         <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.11.0</version>
+                <executions>
+                    <execution>
+                        <id>generate-jni-headers</id>
+                        <phase>generate-sources</phase>
+                        <goals>
+                            <goal>compile</goal>
+                        </goals>
+                        <configuration>
+                            <fork>true</fork>
+                            <compilerArgs>
+                                <arg>-h</arg>
+                                <arg>${project.build.directory}/generated-jni-headers</arg>
+                            </compilerArgs>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.1.0</version>
+                <executions>
+                    <execution>
+                        <id>compile-native</id>
+                        <phase>compile</phase>
+                        <goals>
+                            <goal>exec</goal>
+                        </goals>
+                        <configuration>
+                            <executable>cl.exe</executable>
+                            <workingDirectory>${project.build.directory}\generated-sources\natives</workingDirectory>
+                            <arguments>
+                                <argument>/I</argument>
+                                <argument>${java.home}\include</argument>
+                                <argument>/I</argument>
+                                <argument>${java.home}\include\win32</argument>
+                                <argument>/I"${project.build.directory}\generated-jni-headers"</argument>
+                                <argument>/LD</argument>
+                                <argument>${project.basedir}\src\main\cpp\App.cpp</argument>
+                                <argument>/Fe:${project.build.directory}\generated-sources\natives\app.dll</argument>
+                            </arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+                <!-- Para ejecutar el main desde Maven -->
+                <configuration>
+                    <mainClass>com.arnoldnorabuena.App</mainClass>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.3.1</version>
+                <executions>
+                    <execution>
+                        <id>copy-dll</id>
+                        <phase>prepare-package</phase>
+                        <goals>
+                            <goal>copy-resources</goal>
+                        </goals>
+                        <configuration>
+                            <outputDirectory>${project.build.outputDirectory}/natives</outputDirectory>
+                            <resources>
+                                <resource>
+                                    <directory>${project.build.directory}\generated-sources\natives</directory>
+                                    <includes>
+                                        <include>*.dll</include>
+                                    </includes>
+                                </resource>
+                            </resources>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-jar-plugin</artifactId>
@@ -46,8 +115,6 @@
             </plugin>
         </plugins>
     </build>
-
-
     <profiles>
         <profile>
             <id>native-msvc</id>
@@ -60,27 +127,24 @@
                         <executions>
                             <execution>
                                 <id>compile-native</id>
-                                <phase>generate-resources</phase>
+                                <phase>compile</phase>
                                 <goals>
                                     <goal>exec</goal>
                                 </goals>
                                 <configuration>
                                     <executable>cl.exe</executable>
+                                    <workingDirectory>${project.build.directory}\generated-sources\natives
+                                    </workingDirectory>
                                     <arguments>
                                         <argument>/I</argument>
                                         <argument>${java.home}\include</argument>
                                         <argument>/I</argument>
                                         <argument>${java.home}\include\win32</argument>
+                                        <argument>/I"${project.build.directory}\generated-jni-headers"</argument>
                                         <argument>/LD</argument>
-                                        <argument>${project.basedir}\src\main\java\com\arnoldnorabuena\natives\App.cpp</argument>
-                                        <argument>/Fe:${project.basedir}\src\main\resources\natives\app.dll</argument>
-                                        <!--                                comando para ejecutar con MinGW-->
-                                        <!--                                <argument>-I${java.home}\include</argument>-->
-                                        <!--                                <argument>-I${java.home}\include\win32</argument>-->
-                                        <!--                                <argument>-shared</argument>-->
-                                        <!--                                <argument>-o</argument>-->
-                                        <!--                                <argument>${project.build.directory}\app.dll</argument>-->
-                                        <!--                                <argument>${project.basedir}\src\main\native\App.cpp</argument>-->
+                                        <argument>${project.basedir}\src\main\cpp\App.cpp</argument>
+                                        <argument>/Fe:${project.build.directory}\generated-sources\natives\app.dll
+                                        </argument>
                                     </arguments>
                                 </configuration>
                             </execution>
@@ -98,25 +162,22 @@
             <build>
                 <plugins>
                     <plugin>
-                        <groupId>org.codehaus.mojo</groupId>
-                        <artifactId>exec-maven-plugin</artifactId>
-                        <version>3.1.0</version>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-compiler-plugin</artifactId>
+                        <version>3.11.0</version>
                         <executions>
                             <execution>
                                 <id>generate-jni-headers</id>
                                 <phase>generate-sources</phase>
                                 <goals>
-                                    <goal>exec</goal>
+                                    <goal>compile</goal>
                                 </goals>
                                 <configuration>
-                                    <!-- ejecutable javac -->
-                                    <executable>${java.home}/bin/javac</executable>
-                                    <arguments>
-                                        <argument>-h</argument>
-                                        <argument>${project.basedir}/src/main/java/com/arnoldnorabuena/natives</argument>
-                                        <argument>${project.basedir}/src/main/java/com/arnoldnorabuena/App.java
-                                        </argument>
-                                    </arguments>
+                                    <fork>true</fork>
+                                    <compilerArgs>
+                                        <arg>-h</arg>
+                                        <arg>${project.build.directory}/generated-jni-headers</arg>
+                                    </compilerArgs>
                                 </configuration>
                             </execution>
                         </executions>
